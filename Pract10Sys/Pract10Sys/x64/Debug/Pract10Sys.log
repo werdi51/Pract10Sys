@@ -1,0 +1,3 @@
+﻿  Pract10Sys.cpp
+C:\Users\anton\OneDrive\Desktop\Pract10Sys-main\Pract10Sys\Pract10Sys.cpp(124,45): warning C4312: приведение типов: преобразование из "int" в "void *" большего размера
+  Pract10Sys.vcxproj -> C:\Users\anton\OneDrive\Desktop\Pract10Sys-main\Pract10Sys\x64\Debug\Pract10Sys.exe

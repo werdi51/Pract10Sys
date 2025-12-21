@@ -1,0 +1,4 @@
+﻿  Pract10Sys.cpp
+C:\Users\st310-03\Desktop\Pract10Sys\Pract10Sys.cpp(10,7): error C2143: синтаксическая ошибка: отсутствие ";" перед "<"
+C:\Users\st310-03\Desktop\Pract10Sys\Pract10Sys.cpp(10,7): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\st310-03\Desktop\Pract10Sys\Pract10Sys.cpp(10,7): error C2059: синтаксическая ошибка: <
